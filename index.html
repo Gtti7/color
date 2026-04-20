@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Click to Change Color</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+    transition:0.5s;
+    cursor:pointer;
+}
+
+h1{
+    color:white;
+    text-shadow:2px 2px 5px black;
+}
+</style>
+</head>
+
+<body onclick="changeColor()">
+
+
+
+<script>
+
+let colors = [
+"#e74c3c", // red
+"#3498db", // blue
+"#2ecc71", // green
+"#9b59b6", // purple
+"#f1c40f", // yellow
+"#1abc9c", // cyan
+"#34495e", // dark blue-gray
+
+// ➕ extra 10 colors
+"#ff5733",
+"#ff33a8",
+"#33ff57",
+"#3357ff",
+"#ff8c33",
+"#8e44ad",
+"#16a085",
+"#2c3e50",
+"#f39c12",
+"#d35400"
+];
+
+function changeColor(){
+    let randomColor = colors[Math.floor(Math.random() * colors.length)];
+    document.body.style.background = randomColor;
+}
+
+</script>
+
+</body>
+</html>
